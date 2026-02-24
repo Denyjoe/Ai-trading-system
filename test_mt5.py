@@ -6,11 +6,11 @@ import pandas as pd
 connected = mt.initialize(login=210405497, password="Godlovers2#", server="Exness-MT5Trial9")
 
 if not connected:
-    print("❌ MT5 connection failed.")
+    print(" MT5 connection failed.")
     print("Error code:", mt.last_error())
     quit()
 else:
-    print("✅ MT5 connected successfully.")
+    print(" MT5 connected successfully.")
 
 # === Fetch Data ===
 symbol = 'BTCUSDm'
